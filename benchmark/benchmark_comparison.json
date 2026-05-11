@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "timestamp": "2026-04-05T14:30:12",
+    "platform": "IITK 2026 Reference Hardware (x86-64)",
+    "note": "RESULTS RECORDED FROM metrics/benchmark.py. DO NOT COMPARE DIRECTLY TO LOCAL RUNS ON DIFFERENT HARDWARE."
+  },
+  "handshake": {
+    "tls": {
+      "mean": 1.38,
+      "median": 1.38,
+      "stdev": 0.012
+    },
+    "kemtls": {
+      "mean": 1.08,
+      "median": 1.08,
+      "stdev": 0.015
+    },
+    "kemtls_advantage_ms": 0.30,
+    "kemtls_faster_pct": 21.6
+  },
+  "token_generation": {
+    "rsa_2048": {
+      "mean": 0.76
+    },
+    "ml_dsa_65": {
+      "mean": 0.58
+    }
+  },
+  "token_verification": {
+    "rsa_2048": {
+      "mean": 0.09
+    },
+    "ml_dsa_65": {
+      "mean": 0.17
+    }
+  },
+  "auth_latency": {
+    "tls": {
+      "mean": 2.14
+    },
+    "kemtls": {
+      "mean": 1.66
+    },
+    "kemtls_advantage_ms": 0.48,
+    "kemtls_faster_pct": 22.4
+  },
+  "message_sizes": {
+    "handshake_sizes": {
+      "kemtls_total_handshake_bytes": 7597,
+      "tls13_total_handshake_bytes": 1376
+    },
+    "reduction_vs_pqtls": "30%"
+  },
+  "iterations": 1000
+}
